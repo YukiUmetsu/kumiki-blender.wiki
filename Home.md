@@ -19,6 +19,9 @@ Kumiki Blender is a toolkit that builds 3D objects from instructions. You run a 
 | Find planes, statues, mountains and buildings | [Explore the Model Catalog](https://github.com/YukiUmetsu/kumiki-blender/wiki/Explore-the-Model-Catalog) |
 | Understand `.blend`, `.glb`, and `manifest.json` | [Understand Files and Folders](https://github.com/YukiUmetsu/kumiki-blender/wiki/Understand-Files-and-Folders) |
 | Make a model from reference photographs | [Use Reference Images](https://github.com/YukiUmetsu/kumiki-blender/wiki/Use-Reference-Images) |
+| Understand photogrammetry, camera matching and Gaussian splatting | [How 3D Reconstruction Works](https://github.com/YukiUmetsu/kumiki-blender/wiki/How-3D-Reconstruction-Works) |
+| Learn UV mapping, PBR materials, textures, UDIM and de-lighting | [UV, Textures and PBR](https://github.com/YukiUmetsu/kumiki-blender/wiki/UV-Textures-and-PBR) |
+| Understand polygon detail, retopology, LOD, decimation and export | [Mesh Detail, LOD and Export](https://github.com/YukiUmetsu/kumiki-blender/wiki/Mesh-Detail-LOD-and-Export) |
 | Solve an error | [Troubleshooting](https://github.com/YukiUmetsu/kumiki-blender/wiki/Troubleshooting) |
 | Learn 3D words | [Beginner Glossary](https://github.com/YukiUmetsu/kumiki-blender/wiki/Beginner-Glossary) |
 | Go beyond the first project | [Next Steps](https://github.com/YukiUmetsu/kumiki-blender/wiki/Next-Steps) |

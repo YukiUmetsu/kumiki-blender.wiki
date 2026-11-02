@@ -37,6 +37,14 @@ The example is a desk-lamp assembly. On Windows, replace `python` with `.\.venv\
 
 Learn why a technically valid model may still look artificial:
 
+If the terminology is unfamiliar, start with these beginner-friendly explanations of **how** each method works:
+
+1. [Photogrammetry, 3D scans and Gaussian splatting](https://github.com/YukiUmetsu/kumiki-blender/wiki/How-3D-Reconstruction-Works).
+2. [UV maps, PBR, roughness, displacement and UDIM](https://github.com/YukiUmetsu/kumiki-blender/wiki/UV-Textures-and-PBR).
+3. [Topology, retopology, decimation and LOD](https://github.com/YukiUmetsu/kumiki-blender/wiki/Mesh-Detail-LOD-and-Export).
+
+Then assess the model:
+
 - **Shape:** silhouette, dimensions and proportions must match references.
 - **Surface:** look at fine carving, seams, wear, scale-appropriate roughness and texture.
 - **Lighting:** judge material response under multiple angles, not only one flattering hero view.

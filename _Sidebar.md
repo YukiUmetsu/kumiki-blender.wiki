@@ -16,6 +16,12 @@
 - [Use Reference Images](https://github.com/YukiUmetsu/kumiki-blender/wiki/Use-Reference-Images)
 - [Next Steps](https://github.com/YukiUmetsu/kumiki-blender/wiki/Next-Steps)
 
+**How the technology works**
+
+- [3D Reconstruction and Gaussian Splatting](https://github.com/YukiUmetsu/kumiki-blender/wiki/How-3D-Reconstruction-Works)
+- [UV, Textures, PBR and UDIM](https://github.com/YukiUmetsu/kumiki-blender/wiki/UV-Textures-and-PBR)
+- [Mesh Detail, LOD and Export](https://github.com/YukiUmetsu/kumiki-blender/wiki/Mesh-Detail-LOD-and-Export)
+
 **Help**
 
 - [Troubleshooting](https://github.com/YukiUmetsu/kumiki-blender/wiki/Troubleshooting)

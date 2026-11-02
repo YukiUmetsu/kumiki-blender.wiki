@@ -52,6 +52,8 @@ The repository's `import-asset` workflow explicitly requires a provenance declar
 
 These are **not required for the first tower**:
 
+For a plain-English introduction before the technical instructions, read [How 3D Reconstruction Works](https://github.com/YukiUmetsu/kumiki-blender/wiki/How-3D-Reconstruction-Works), then [UV, Textures and PBR](https://github.com/YukiUmetsu/kumiki-blender/wiki/UV-Textures-and-PBR).
+
 - [Reference reconstruction](https://github.com/YukiUmetsu/kumiki-blender/blob/main/docs/REFERENCE_RECONSTRUCTION.md): audits a photo collection and checks whether it has enough viewpoints. Optional COLMAP/pycolmap photogrammetry requires sufficiently overlapping photographs.
 - [Dense statue reconstruction](https://github.com/YukiUmetsu/kumiki-blender/blob/main/docs/DENSE_STATUE_RECONSTRUCTION.md): reconstructs candidate geometry from registered photos; it is not a guaranteed one-click model or facial likeness.
 - [Anatomical head bases](https://github.com/YukiUmetsu/kumiki-blender/blob/main/docs/ANATOMICAL_HEAD_BASES.md): align a reviewed human head mesh to a monument's facial landmarks, then inspect/sculpt it.
