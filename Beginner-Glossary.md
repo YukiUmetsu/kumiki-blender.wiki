@@ -56,6 +56,9 @@ You do not need to memorize these words. Come back here whenever you see an unfa
 | **Camera registration** | Finding where a real camera was and how it was oriented when it took a photo |
 | **Point cloud** | A collection of 3D sample points, often produced by scanning or photogrammetry |
 | **Mask** | An image marking which pixels belong to the subject and which belong to the background |
+| **Segmentation** | Separating pixels in an image into regions, such as a statue and its surroundings |
+| **SAM 2 (Segment Anything Model 2)** | A promptable AI model that predicts object masks from boxes or clicks in images and videos; it does not construct 3D geometry |
+| **Positive / negative point** | A click telling segmentation to include part of the object / exclude a background region |
 | **3D Gaussian splatting** | Representing a captured 3D scene with many optimized colored, translucent blobs that render from different camera angles |
 | **Gaussian** | A smooth mathematical bell-shaped distribution; in 3D splatting it describes a soft ellipsoid |
 | **Opacity / alpha** | How transparent or opaque a pixel, material or Gaussian splat is |
@@ -66,7 +69,8 @@ You do not need to memorize these words. Come back here whenever you see an unfa
 Want to understand **how** the technology works rather than just memorize definitions?
 
 1. [How 3D Reconstruction Works](https://github.com/YukiUmetsu/kumiki-blender/wiki/How-3D-Reconstruction-Works): photogrammetry, point clouds, Gaussian splatting and meshes.
-2. [UV, Textures and PBR](https://github.com/YukiUmetsu/kumiki-blender/wiki/UV-Textures-and-PBR): UV maps, UDIM, roughness, normal maps, de-lighting and baking.
-3. [Mesh Detail, LOD and Export](https://github.com/YukiUmetsu/kumiki-blender/wiki/Mesh-Detail-LOD-and-Export): retopology, decimation, performance and file formats.
+2. [SAM 2 Foreground Segmentation](https://github.com/YukiUmetsu/kumiki-blender/wiki/SAM-2-Foreground-Segmentation): how masks separate statues from backgrounds.
+3. [UV, Textures and PBR](https://github.com/YukiUmetsu/kumiki-blender/wiki/UV-Textures-and-PBR): UV maps, UDIM, roughness, normal maps, de-lighting and baking.
+4. [Mesh Detail, LOD and Export](https://github.com/YukiUmetsu/kumiki-blender/wiki/Mesh-Detail-LOD-and-Export): retopology, decimation, performance and file formats.
 
 You can also go back to [Start Here](https://github.com/YukiUmetsu/kumiki-blender/wiki/Start-Here) and [Make Your First 3D Model](https://github.com/YukiUmetsu/kumiki-blender/wiki/Make-Your-First-3D-Model).

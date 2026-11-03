@@ -19,6 +19,7 @@
 **How the technology works**
 
 - [3D Reconstruction and Gaussian Splatting](https://github.com/YukiUmetsu/kumiki-blender/wiki/How-3D-Reconstruction-Works)
+- [SAM 2 Foreground Segmentation](https://github.com/YukiUmetsu/kumiki-blender/wiki/SAM-2-Foreground-Segmentation)
 - [UV, Textures, PBR and UDIM](https://github.com/YukiUmetsu/kumiki-blender/wiki/UV-Textures-and-PBR)
 - [Mesh Detail, LOD and Export](https://github.com/YukiUmetsu/kumiki-blender/wiki/Mesh-Detail-LOD-and-Export)
 

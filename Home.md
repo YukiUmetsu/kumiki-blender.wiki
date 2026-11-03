@@ -20,6 +20,7 @@ Kumiki Blender is a toolkit that builds 3D objects from instructions. You run a 
 | Understand `.blend`, `.glb`, and `manifest.json` | [Understand Files and Folders](https://github.com/YukiUmetsu/kumiki-blender/wiki/Understand-Files-and-Folders) |
 | Make a model from reference photographs | [Use Reference Images](https://github.com/YukiUmetsu/kumiki-blender/wiki/Use-Reference-Images) |
 | Understand photogrammetry, camera matching and Gaussian splatting | [How 3D Reconstruction Works](https://github.com/YukiUmetsu/kumiki-blender/wiki/How-3D-Reconstruction-Works) |
+| Remove background from statue photos with SAM 2 | [SAM 2 Foreground Segmentation](https://github.com/YukiUmetsu/kumiki-blender/wiki/SAM-2-Foreground-Segmentation) |
 | Learn UV mapping, PBR materials, textures, UDIM and de-lighting | [UV, Textures and PBR](https://github.com/YukiUmetsu/kumiki-blender/wiki/UV-Textures-and-PBR) |
 | Understand polygon detail, retopology, LOD, decimation and export | [Mesh Detail, LOD and Export](https://github.com/YukiUmetsu/kumiki-blender/wiki/Mesh-Detail-LOD-and-Export) |
 | Solve an error | [Troubleshooting](https://github.com/YukiUmetsu/kumiki-blender/wiki/Troubleshooting) |

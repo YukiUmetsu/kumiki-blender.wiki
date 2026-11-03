@@ -60,6 +60,7 @@ flowchart TD
 - Photos must **overlap**. The software needs to recognize the same surface features across images.
 - Reflective metal, plain white walls and moving objects make feature matching harder.
 - Background trees can accidentally turn into part of the reconstructed mesh. **Masks** tell the program which image pixels belong to the statue.
+- [SAM 2 foreground segmentation](https://github.com/YukiUmetsu/kumiki-blender/wiki/SAM-2-Foreground-Segmentation) can create these masks from boxes and positive/negative clicks. Every mask still needs visual and cross-view QA before training.
 - Shadows and sunlight may become stuck in the captured texture. See [de-lighting](https://github.com/YukiUmetsu/kumiki-blender/wiki/UV-Textures-and-PBR).
 - The first reconstruction may have an **arbitrary scale**. Known measurements or **survey anchors** are needed to establish real dimensions.
 
@@ -126,6 +127,7 @@ No method guarantees perfect likeness. For a real monument, **compare neutral-li
 
 ## Learn the next pieces
 
+- [SAM 2 foreground segmentation](https://github.com/YukiUmetsu/kumiki-blender/wiki/SAM-2-Foreground-Segmentation): how to preserve the whole statue and exclude background when reconstructing from photos.
 - [UV, textures and PBR](https://github.com/YukiUmetsu/kumiki-blender/wiki/UV-Textures-and-PBR): how photos and material properties are attached to surfaces.
 - [Mesh detail, LOD and export](https://github.com/YukiUmetsu/kumiki-blender/wiki/Mesh-Detail-LOD-and-Export): how to keep models detailed without making them unnecessarily heavy.
 - [Use Reference Images](https://github.com/YukiUmetsu/kumiki-blender/wiki/Use-Reference-Images): a beginner-friendly quality workflow.
